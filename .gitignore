@@ -3,3 +3,8 @@ mlruns/
 mlartifacts/
 mlflow.db
 __pycache__/
+
+models/
+data/prepare/
+reports/
+data/transactions_corrompu.csv
